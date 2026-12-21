@@ -1,0 +1,11 @@
+Lab Assignment 4- Findings and Observations
+
+The assignment involved collecting news articles related to Jalgaon district from five online news websites using Python web scraping techniques.
+
+The extracted textual content was preprocessed using the NLTK library by converting text into lowercase, tokenization and removing punctuation, numbers and stopwords.
+
+Word frequency analysis was performed to identify the most frequently occurring words, while trigram analysis identified commonly occurring three-word combinations.
+
+A word cloud was generated to visually represent the most frequently occurring terms in the collected news articles.
+
+Conclusion: This exercise demonstrates the use of web scraping and Natural Language Processing techniques for analysing district-level news and identifying important topics and trends from online news sources.
